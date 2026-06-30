@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <rect width="1800" height="1200" fill="#111418"/>
+  <text x="70" y="90" fill="#f5ecdf" font-size="42" font-family="'Malgun Gothic', sans-serif" font-weight="700">전체 스토리보드</text>
+  <text x="70" y="128" fill="#c4ccd5" font-size="20" font-family="'Malgun Gothic', sans-serif">관람객 시선 이동, 인터랙션, 사운드 큐를 6개 장면으로 압축한 종합 보드</text>
+
+  <g font-family="'Malgun Gothic', sans-serif">
+    <rect x="70" y="180" width="520" height="280" rx="24" fill="#1b212a" stroke="#5b6572"/>
+    <text x="96" y="220" fill="#f4eadf" font-size="28" font-weight="700">01 로비 진입</text>
+    <rect x="96" y="246" width="470" height="150" rx="18" fill="#3b332e"/>
+    <rect x="126" y="272" width="150" height="98" rx="10" fill="#0d0f13"/>
+    <rect x="300" y="272" width="230" height="98" rx="10" fill="#7d664d"/>
+    <text x="96" y="428" fill="#d7dee5" font-size="16">카메라: 정면 저속 돌입 / 인터랙션: 전시 소개 팝업, 조작 가이드</text>
+
+    <rect x="640" y="180" width="520" height="280" rx="24" fill="#d7d2ca" stroke="#8d979f"/>
+    <text x="666" y="220" fill="#28313b" font-size="28" font-weight="700">02 빛의 해방</text>
+    <rect x="666" y="246" width="470" height="150" rx="18" fill="#ebe5da"/>
+    <circle cx="760" cy="316" r="42" fill="#f7f1d8"/>
+    <rect x="840" y="270" width="220" height="96" rx="12" fill="#9cb1ba"/>
+    <text x="666" y="428" fill="#28313b" font-size="16">카메라: 완만한 패닝 / 인터랙션: 확대 보기, 큐레이터 음성 시작</text>
+
+    <rect x="1210" y="180" width="520" height="280" rx="24" fill="#1a2029" stroke="#6d7e90"/>
+    <text x="1236" y="220" fill="#edf2f7" font-size="28" font-weight="700">03 형태의 분해</text>
+    <rect x="1236" y="246" width="470" height="150" rx="18" fill="#101319"/>
+    <polygon points="1290,372 1352,260 1410,372" fill="#506074"/>
+    <polygon points="1386,372 1458,280 1526,372" fill="#b9cad5"/>
+    <text x="1236" y="428" fill="#d0dae3" font-size="16">카메라: 사선 이동 / 인터랙션: 3D 오브젝트 회전, 면 분해 팝업</text>
+
+    <rect x="70" y="520" width="520" height="280" rx="24" fill="#2c1e1c" stroke="#9b624f"/>
+    <text x="96" y="560" fill="#f9e4d9" font-size="28" font-weight="700">04 도시와 기계</text>
+    <rect x="96" y="586" width="470" height="150" rx="18" fill="#6d372f"/>
+    <rect x="128" y="616" width="280" height="24" rx="10" fill="#cc8d73"/>
+    <rect x="128" y="656" width="240" height="24" rx="10" fill="#f0c4ae"/>
+    <text x="96" y="768" fill="#f1c9b8" font-size="16">카메라: 복도 추적 / 인터랙션: 영상월, 기계 리듬 사운드 큐 상승</text>
+
+    <rect x="640" y="520" width="520" height="280" rx="24" fill="#231b30" stroke="#a88248"/>
+    <text x="666" y="560" fill="#f3e0bf" font-size="28" font-weight="700">05 내면과 추상</text>
+    <rect x="666" y="586" width="470" height="150" rx="18" fill="#2f2540"/>
+    <circle cx="900" cy="660" r="56" fill="#c39550"/>
+    <text x="666" y="768" fill="#e8cdab" font-size="16">카메라: 고정에 가까운 느린 호흡 / 인터랙션: 사운드, 월 텍스트 집중</text>
+
+    <rect x="1210" y="520" width="520" height="280" rx="24" fill="#eff3f6" stroke="#a5c2ce"/>
+    <text x="1236" y="560" fill="#32414c" font-size="28" font-weight="700">06 참여하는 현재</text>
+    <rect x="1236" y="586" width="470" height="150" rx="18" fill="#dde7ed"/>
+    <path d="M1310 704 Q1410 584 1510 704" stroke="#66e0ff" stroke-width="18" fill="none"/>
+    <text x="1236" y="768" fill="#32414c" font-size="16">카메라: 플레이어 중심 / 인터랙션: 실루엣 반응, 이동 궤적 시각화</text>
+  </g>
+
+  <text x="70" y="1120" fill="#c4ccd5" font-size="18" font-family="'Malgun Gothic', sans-serif">사운드 흐름: 로비 저역 패드 → 자연광 앰비언스 → 구조 타격음 → 기계 리듬 → 드론 사운드 → 반응형 디지털 음색</text>
+</svg>

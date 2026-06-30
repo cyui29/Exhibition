@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#11151b"/>
+  <text x="70" y="100" fill="#f7efe3" font-size="40" font-family="'Malgun Gothic', sans-serif" font-weight="700">조명 · 색채 · 타이포 가이드</text>
+  <text x="70" y="138" fill="#b7c0cb" font-size="20" font-family="'Malgun Gothic', sans-serif">방별 광원 콘트라스트와 색상 전환 규칙을 한 장으로 정리한 프로덕션 보드</text>
+
+  <rect x="70" y="190" width="270" height="560" rx="24" fill="#ece4d8"/>
+  <text x="96" y="234" fill="#24313f" font-size="26" font-family="'Malgun Gothic', sans-serif" font-weight="700">1전시실</text>
+  <rect x="96" y="266" width="218" height="80" rx="16" fill="#f5f0e7"/>
+  <rect x="96" y="362" width="218" height="80" rx="16" fill="#b2c2b8"/>
+  <rect x="96" y="458" width="218" height="80" rx="16" fill="#a8bfcb"/>
+  <text x="96" y="584" fill="#24313f" font-size="16" font-family="'Malgun Gothic', sans-serif">확산광 위주, 부드러운 그림자, 자연광 반사</text>
+  <text x="96" y="614" fill="#24313f" font-size="16" font-family="'Malgun Gothic', sans-serif">입문 관람객이 안심하고 진입하는 첫 장면</text>
+
+  <rect x="370" y="190" width="270" height="560" rx="24" fill="#1d232d"/>
+  <text x="396" y="234" fill="#f0f5f8" font-size="26" font-family="'Malgun Gothic', sans-serif" font-weight="700">2전시실</text>
+  <polygon points="410,520 500,280 590,520" fill="#46576e"/>
+  <polygon points="450,560 530,340 610,560" fill="#9ab0c3"/>
+  <text x="396" y="614" fill="#d3dce4" font-size="16" font-family="'Malgun Gothic', sans-serif">하드 스포트, 날카로운 음영, 분해된 벽체 리듬</text>
+  <text x="396" y="644" fill="#d3dce4" font-size="16" font-family="'Malgun Gothic', sans-serif">블랙과 코발트 대비로 구조적 긴장 형성</text>
+
+  <rect x="670" y="190" width="270" height="560" rx="24" fill="#3a221f"/>
+  <text x="696" y="234" fill="#fee8dc" font-size="26" font-family="'Malgun Gothic', sans-serif" font-weight="700">3전시실</text>
+  <rect x="710" y="290" width="190" height="36" rx="10" fill="#aa533e"/>
+  <rect x="710" y="348" width="190" height="36" rx="10" fill="#73382b"/>
+  <rect x="710" y="406" width="190" height="36" rx="10" fill="#ddb494"/>
+  <rect x="710" y="486" width="190" height="18" rx="8" fill="#f7d8c5"/>
+  <rect x="710" y="520" width="150" height="18" rx="8" fill="#f7d8c5"/>
+  <text x="696" y="614" fill="#f8d7c8" font-size="16" font-family="'Malgun Gothic', sans-serif">리니어 라이트, 점멸 효과, 긴 복도형 시야</text>
+  <text x="696" y="644" fill="#f8d7c8" font-size="16" font-family="'Malgun Gothic', sans-serif">산업 포스터형 타이포와 기계 사운드 결합</text>
+
+  <rect x="970" y="190" width="270" height="560" rx="24" fill="#231b30"/>
+  <text x="996" y="234" fill="#f3e4cd" font-size="26" font-family="'Malgun Gothic', sans-serif" font-weight="700">4전시실</text>
+  <circle cx="1105" cy="390" r="86" fill="#c99850" opacity="0.82"/>
+  <circle cx="1105" cy="390" r="42" fill="#f0d9aa" opacity="0.92"/>
+  <text x="996" y="614" fill="#efd2ab" font-size="16" font-family="'Malgun Gothic', sans-serif">낮은 조도, 후광 중심, 깊은 색면 체험</text>
+  <text x="996" y="644" fill="#efd2ab" font-size="16" font-family="'Malgun Gothic', sans-serif">벤치와 정적 사운드로 체류 시간을 연장</text>
+
+  <rect x="1270" y="190" width="260" height="560" rx="24" fill="#f5f8fa"/>
+  <text x="1296" y="234" fill="#30414d" font-size="26" font-family="'Malgun Gothic', sans-serif" font-weight="700">5전시실</text>
+  <rect x="1310" y="282" width="180" height="230" rx="20" fill="#d7e2ea"/>
+  <path d="M1360 500 Q1400 360 1440 500" stroke="#7be7ff" stroke-width="16" fill="none"/>
+  <circle cx="1400" cy="362" r="24" fill="#ffffff"/>
+  <text x="1296" y="614" fill="#30414d" font-size="16" font-family="'Malgun Gothic', sans-serif">화이트 랩 베이스, 시안 반응광, 실루엣 강조</text>
+  <text x="1296" y="644" fill="#30414d" font-size="16" font-family="'Malgun Gothic', sans-serif">플레이어가 화면의 일부가 되는 열린 무대</text>
+
+  <text x="70" y="820" fill="#d1d7df" font-size="18" font-family="'Malgun Gothic', sans-serif">타이포 원칙: 제목은 굵은 고딕, 월 텍스트는 1문장 중심, 팝업은 짧은 지시형 문장 사용</text>
+</svg>
